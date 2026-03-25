@@ -1,0 +1,134 @@
+/*Buenas practicas de CSS incluyen:
+1. Utilizar nombres de clases descriptivos y significativos.
+2. Organizar el código CSS de manera lógica, agrupando estilos relacionados juntos.
+3. Evitar el uso excesivo de selectores anidados para mejorar la legibilidad y el rendimiento.
+4. Utilizar variables CSS para mantener la consistencia en los colores, fuentes y otros valores reutilizables.
+5. Comentar el código CSS para explicar secciones complejas o decisiones de diseño.
+6. Evitar el uso de estilos en línea y preferir la separación de estilos en archivos CSS externos.
+7. Utilizar un sistema de diseño o una metodología como BEM (Block, Element, Modifier) para mantener la consistencia y la escalabilidad del código CSS.
+8. Optimizar las imágenes y otros recursos para mejorar el rendimiento de la página.
+9. Utilizar herramientas de preprocesamiento CSS como SASS o LESS para mejorar la organización y la reutilización del código.
+10. Realizar pruebas de compatibilidad en diferentes navegadores y dispositivos para asegurar una experiencia de usuario consistente.*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-Family: "Young Serif", serif;
+    background-color: hsl(30, 54%, 90%);
+    color: #333;
+    justify-items: center;
+    padding: 40px;
+}
+article {
+    margin-bottom: 40px;
+}
+.recipe-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 30px;
+    width: 35%;
+    height: 1580px;
+}
+.recipe-card section {
+    padding: 5px;
+    padding-top: 20px;
+}
+.title-recipe {
+    margin-bottom: 30px;
+}
+.title-recipe h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.title-recipe p {
+    font-size: 15px;
+    color: #666;
+}
+.indications {
+    background-color: hsl(330, 100%, 98%);
+    width: 100%;
+    height: 190px;
+    border-radius: 8px;
+}
+.indications h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: hsl(14, 45%, 36%);
+    padding-left: 15px;
+}
+.indications ul {
+    padding-left: 30px;
+}
+.indications li {
+    font-size: 16px;
+    color: #333;
+    padding-bottom: 20px;
+}
+.ingredients-section {
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
+    border-bottom: 1px solid #ddd;
+}
+.ingredients-section h2 {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+.ingredients-section ul {
+    padding-left: 30px;
+}
+.ingredients-section li {
+    font-size: 16px;
+    color: #333;
+    padding-bottom: 15px;
+}
+.instructions-section {
+    width: 100%;
+    height: 435px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.instructions-section h2 {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+.instructions-section ol {
+    padding-left: 30px;
+
+}
+.instructions-section li {
+    font-size: 16px;
+    color: #333;
+    padding-bottom: 20px;
+}
+.nutrition-section {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+}
+.nutrition-section h2 {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+.nutrition-section p {
+    font-size: 16px;
+    color: #333;
+    padding-bottom: 15px;
+}
+.nutrition-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nutrition-section td {
+    border-bottom: 1px solid #ddd;
+    color: hsl(332, 51%, 32%);
+    font-weight: bold;
+    padding: 8px;
+    text-align: left;
+    
+}
