@@ -15,109 +15,119 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root {
+  /* Paleta de colores base */
+  --bg-body: hsl(30, 54%, 90%);
+  --bg-card: #ffffff;
+  --bg-surface: hsl(330, 100%, 98%);
+  
+  /* Colores de texto */
+  --text-main: #333333;
+  --text-muted: #666666;
+  --text-brand: hsl(14, 45%, 36%); /* Ese naranja/rojizo bonito */
+  --text-accent: hsl(332, 51%, 32%); /* El color frambuesa de la tabla */
+}
 body {
     font-Family: "Young Serif", serif;
-    background-color: hsl(30, 54%, 90%);
-    color: #333;
-    justify-items: center;
-    padding: 40px;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    padding: 2.5rem; /* Aproximadamente 40px */
 }
 article {
-    margin-bottom: 40px;
+    margin-bottom: 2.5rem; /* Aproximadamente 40px */
+}
+article img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
 }
 .recipe-card {
-    background-color: #fff;
+    background-color: var(--bg-card);
     border-radius: 8px;
-    padding: 30px;
-    width: 35%;
-    height: 1580px;
+    margin: 0 auto;
+
+    padding: 2rem; /* Aproximadamente 32px */
+     /* Magia responsiva: */
+    width: 100%; /* Ocupa todo el espacio disponible... */
+    max-width: 736px; /* ...pero no crezcas más de este límite en PC */
 }
 .recipe-card section {
-    padding: 5px;
-    padding-top: 20px;
+    padding: 0 1.25rem; /* Aproximadamente 20px de padding horizontal */
+    padding-top: 1.25rem; /* Aproximadamente 20px */
 }
 .title-recipe {
-    margin-bottom: 30px;
+    margin-bottom: 1.875rem; /* Aproximadamente 30px */
 }
 .title-recipe h1 {
-    font-size: 24px;
-    margin-bottom: 10px;
+    font-size: 1.5rem; /* Aproximadamente 24px */
+    margin-bottom: 0.625rem; /* Aproximadamente 10px */
 }
 .title-recipe p {
-    font-size: 15px;
-    color: #666;
+    font-size: 1rem; /* Aproximadamente 16px */
+    color: var(--text-muted);
 }
 .indications {
-    background-color: hsl(330, 100%, 98%);
-    width: 100%;
-    height: 190px;
+    background-color: var(--bg-surface);
     border-radius: 8px;
 }
 .indications h3 {
-    font-size: 20px;
-    margin-bottom: 20px;
-    color: hsl(14, 45%, 36%);
-    padding-left: 15px;
+    font-size: 1.25rem;    /* Aproximadamente 20px */
+    margin-bottom: 1.25rem; /* Aproximadamente 20px */
+    padding-left: 1rem;     /* Aproximadamente 16px */
+    color: var(--text-brand);
 }
 .indications ul {
-    padding-left: 30px;
+    padding-left: 1.875rem; /* Aproximadamente 30px */
 }
 .indications li {
-    font-size: 16px;
-    color: #333;
-    padding-bottom: 20px;
+    font-size: 1rem; /* Aproximadamente 16px */
+    color: var(--text-main);
+    padding-bottom: 1.25rem; /* Aproximadamente 20px */
 }
 .ingredients-section {
-    width: 100%;
-    height: 250px;
     border-radius: 8px;
     border-bottom: 1px solid #ddd;
 }
 .ingredients-section h2 {
-    color: hsl(30, 10%, 34%);
-    margin-bottom: 20px;
+    color: var(--text-main);
+    margin-bottom: 1.25rem; /* Aproximadamente 20px */
 }
 .ingredients-section ul {
-    padding-left: 30px;
+    padding-left: 1.875rem; /* Aproximadamente 30px */
 }
 .ingredients-section li {
-    font-size: 16px;
-    color: #333;
-    padding-bottom: 15px;
+    font-size: 1rem; /* Aproximadamente 16px */
+    color: var(--text-main);
+    padding-bottom: 1.25rem; /* Aproximadamente 20px */
 }
 .instructions-section {
-    width: 100%;
-    height: 435px;
     border-radius: 8px;
-    margin-bottom: 10px;
+    margin-bottom: 0.625rem; /* Aproximadamente 10px */
     border-bottom: 1px solid #ddd;
 }
 .instructions-section h2 {
-    color: hsl(30, 10%, 34%);
-    margin-bottom: 20px;
+    color: var(--text-main);
+    margin-bottom: 1.25rem; /* Aproximadamente 20px */
 }
 .instructions-section ol {
-    padding-left: 30px;
-
+    padding-left: 1.875rem; /* Aproximadamente 30px */
 }
 .instructions-section li {
-    font-size: 16px;
-    color: #333;
-    padding-bottom: 20px;
+    font-size: 1rem; /* Aproximadamente 16px */
+    color: var(--text-main);
+    padding-bottom: 1.25rem; /* Aproximadamente 20px */
 }
 .nutrition-section {
-    width: 100%;
-    height: 150px;
     border-radius: 8px;
 }
 .nutrition-section h2 {
-    color: hsl(30, 10%, 34%);
-    margin-bottom: 20px;
+    color: var(--text-main);
+    margin-bottom: 1.25rem; /* Aproximadamente 20px */
 }
 .nutrition-section p {
-    font-size: 16px;
-    color: #333;
-    padding-bottom: 15px;
+    font-size: 1rem; /* Aproximadamente 16px */
+    color: var(--text-main);
+    padding-bottom: 1.25rem; /* Aproximadamente 20px */
 }
 .nutrition-section table {
     width: 100%;
@@ -126,9 +136,16 @@ article {
 
 .nutrition-section td {
     border-bottom: 1px solid #ddd;
-    color: hsl(332, 51%, 32%);
+    color: var(--text-accent);
     font-weight: bold;
-    padding: 8px;
+    padding: 0.5rem 0; /* Aproximadamente 8px verticalmente, sin padding horizontal */
+    text-align: left;
+    
+}
+.nutrition-section th {
+    border-bottom: 1px solid #ddd;
+    color: var(--text-accent);
+    padding: 0.5rem 0; /* Aproximadamente 8px verticalmente, sin padding horizontal */
     text-align: left;
     
 }
